@@ -48,7 +48,7 @@ while saving the data to avoid repeating the same position again.
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/A5_plot_example.png)  
   
 ### Graph without initialize nodes -
-![](https://cdn1.bbcode0.com/uploads/2021/1/8/2cef6a43db36c8b76d0cca5508c550ee-full.png)
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/random_graph_example.png)
 
   
   
