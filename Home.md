@@ -22,18 +22,20 @@ of [NetworkX](https://networkx.org/).
   
 # Comparison tables  
 quick understanding of how the comparison works-  
-the tests shown below are preformed on total of 5 different graphs, each contain a different amount of vertexes and edges.
+the tests shown below are preformed over a total of 5 different graphs, each contains a different amount of vertexes and edges.  
+each table will provide time difference data in seconds comparing a single algorithm between the 3 platforms.
+
 ##### Graph A5 -  48 Vertexes / 166 Edges
 ##### Graph G1k - 1000 Vertexes / 8000 Edges
 ##### Graph G20k - 20,000 Vertexes / 160,000Edges
 ##### Graph G30k - 30,000 Vertexes / 240,000 Edges
 
 
-## test  
+## Shortest Path test - (Dijkstra's algorithm)
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/Shortest%20Path.png)
-## test  
+## No. of strongly connected components - (Trajan's algorithm)
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/Num%20of%20strongly%20connected%20components.png)
-## test  
+## Strongly connected component group of input node - (Trajan's algorithm)  
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/Strong%20connectivity%20group%20of%20node.png)
 
 
