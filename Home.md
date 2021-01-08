@@ -22,7 +22,7 @@ of [NetworkX](https://networkx.org/).
   
 ## Comparison tables
 
-![](file:///C:/Users/97252/PycharmProjects/shortest_path.png)
+
   
 
 
