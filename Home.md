@@ -21,6 +21,14 @@ of [NetworkX](https://networkx.org/).
   
   
 # Comparison tables  
+quick understanding of how the comparison works-  
+the tests shown below are preformed on total of 5 different graphs, each contain a different amount of vertexes and edges.
+##### Graph A5 -  48 Vertexes / 166 Edges
+##### Graph G1k - 1000 Vertexes / 8000 Edges
+##### Graph G20k - 20,000 Vertexes / 160,000Edges
+##### Graph G30k - 30,000 Vertexes / 240,000 Edges
+
+
 ## test  
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/Shortest%20Path.png)
 ## test  
