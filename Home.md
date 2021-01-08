@@ -18,9 +18,11 @@ Initially the Python program represents a directed weighted graph that supports 
 Eventually the main goal of the project was to create a time complexity comparison between our  
 Java graph representation, the new Python graph representation and an existing Python library graph representation  
 of [NetworkX](https://networkx.org/).   
- 
+  
+  
+## Comparison tables
 
-
+![](file:///C:/Users/97252/PycharmProjects/shortest_path.png)
   
 
 
