@@ -79,11 +79,14 @@ each table will provide time difference data in seconds comparing a single algor
   
 ## how to clone the project  
 from  the cmd/terminal use git clone : <br>
-sh
-git clone https://github.com/ShalevAsor/Ex3.git
+
+```sh
+git clone https://github.com/ShalevAsor/Ex2.git
+```
+
 
 *Note* If you have not yet initialed git you should use this command first :
-sh
+
 git init
  
 or you can download the zip file : <br>
