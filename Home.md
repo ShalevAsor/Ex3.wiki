@@ -34,8 +34,9 @@ to investigate every edge's neighbor while tracking back edges by using [depth t
 in order to visualize the graphs we have used [Matplotlib](https://matplotlib.org/index.html) tools  
  to locate the nodes in their initialized position,  in a 2D axis of (x, y).  
 we created a method to initialize the node's location in case it wasn't.  
-**in case all the nodes are position less** - we will randomize the location between 0 to max amount of nodes multiplied, and save the location data  
-in a dictionary so that we don't repeat the same position again and be able to verify so in O(1) complexity. 
+**in case all the nodes are position less** - we will randomize the location between 0 to max amount of nodes multiplied,  
+and save the location data in a dictionary, so that we don't repeat the same position again,
+while verification takes O(1) complexity. 
 **in case only few nodes are position less** - we will randomize the (x, y) values between the (max height, min height) position of previous nodes  
 while saving the data to avoid repeating the same position again.  
 
