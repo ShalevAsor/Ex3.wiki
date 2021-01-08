@@ -22,11 +22,11 @@ of [NetworkX](https://networkx.org/).
   
 # Comparison tables  
 ## test  
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/shortest_path.png)
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/Shortest%20Path.png)
 ## test  
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/node's%20strongly%20connected%20component.png)
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/Num%20of%20strongly%20connected%20components.png)
 ## test  
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/num_of_scc.png)
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/Strong%20connectivity%20group%20of%20node.png)
 
 
   
