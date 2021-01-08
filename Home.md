@@ -30,9 +30,9 @@ each table will provide time difference data in seconds comparing a single algor
 ##### Graph G20k - 20,000 Vertexes / 160,000Edges
 ##### Graph G30k - 30,000 Vertexes / 240,000 Edges
 
-- ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `#f03c15`
-- ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `#c5f015`
-- ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `#1589F0`
+- ![#f03c15](https://via.placeholder.com/15/F3A412/000000?text=+) `Python`
+- ![#c5f015](https://via.placeholder.com/15/05C814/000000?text=+) `Java`
+- ![#1589F0](https://via.placeholder.com/15/5286DC/000000?text=+) `-NetworkX`
 
 ## Shortest Path test - (Dijkstra's algorithm)
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/Shortest%20Path.png)  
