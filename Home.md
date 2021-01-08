@@ -30,13 +30,20 @@ each table will provide time difference data in seconds comparing a single algor
 ##### Graph G20k - 20,000 Vertexes / 160,000Edges
 ##### Graph G30k - 30,000 Vertexes / 240,000 Edges
 
+- ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+)
+- ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)
+- ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+)
 
 ## Shortest Path test - (Dijkstra's algorithm)
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/Shortest%20Path.png)
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/Shortest%20Path.png)  
+  
 ## No. of strongly connected components - (Trajan's algorithm)
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/Num%20of%20strongly%20connected%20components.png)
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/Num%20of%20strongly%20connected%20components.png)  
+  
 ## Strongly connected component group of input node - (Trajan's algorithm)  
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/Strong%20connectivity%20group%20of%20node.png)
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/Strong%20connectivity%20group%20of%20node.png)  
+  
+
 
 
   
