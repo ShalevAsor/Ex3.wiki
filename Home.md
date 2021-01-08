@@ -11,6 +11,15 @@ Welcome to the Ex3 wiki!
 
 
 ## Project purpose -  
-test  
-test  
-test  
+The purpose of this project was to take our Java programming skills and graphs knowledge  
+and translate them into a Python program.  
+Initially the Python program represents a directed weighted graph that supports various kind of algorithms.  
+(more info about the kind of algorithms and functions in the ReadMe file)  
+Eventually the main goal of the project was to create a time complexity comparison between our  
+previous Java graph representation, the new Python graph representation and an existing Python library graph representation, "NetworkX".  
+
+
+  
+
+
+ 
