@@ -6,3 +6,4 @@ Welcome to the Ex3 wiki!
 - how to install the libraries
 - graph compression
 - more plot examples 
+**test**
