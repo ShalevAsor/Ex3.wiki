@@ -3,8 +3,8 @@ Welcome to the Ex3 wiki!
   
 ## table of contents:
 - brief about the project
+- algorithms
 - graph comparison 
-- more plot examples 
 - how to clone the project 
 - how to install the libraries
 
@@ -18,6 +18,17 @@ Initially the Python program represents a directed weighted graph that supports 
 Eventually the main goal of the project was to create a time complexity comparison between our  
 Java graph representation, the new Python graph representation and an existing Python library graph representation  
 of [NetworkX](https://networkx.org/).   
+  
+# Algorithms
+## Shortest path / Shortest path distance:  
+in order to obtain the shortest path or shortest path distance in a directed weighted graph,  
+we have implemented [Dikstra's Algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) 
+to investigate every edge weight from source node to destination node with [breadth traversal](https://en.wikipedia.org/wiki/Breadth-first_search).  
+  
+## Strongly connected components:  
+in order to obtain the [Strongly connected components](https://en.wikipedia.org/wiki/Strongly_connected_component) list/s in a directed weighted graph,  
+we have implemented [Trajan's Algorithm](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm) recursively    
+to investigate every edge's neighbor while tracking back edges by using [depth traversal](https://en.wikipedia.org/wiki/Depth-first_search).
   
   
 # Comparison tables  
