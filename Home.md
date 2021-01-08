@@ -21,7 +21,7 @@ of [NetworkX](https://networkx.org/).
   
   
 ## Comparison tables  
-![Alt text](/relative/path/to/node's strongly connected component.png?raw=true "Optional Title")
+![Alt text](Ex3/data/node's strongly connected component.png?raw=true "Optional Title")
 
 
   
