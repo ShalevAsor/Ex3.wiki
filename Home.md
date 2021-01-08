@@ -34,13 +34,13 @@ each table will provide time difference data in seconds comparing a single algor
 - ![#c5f015](https://via.placeholder.com/15/1AC536/000000?text=+) `Java`
 - ![#1589F0](https://via.placeholder.com/15/5286DC/000000?text=+) `NetworkX`
 
-## Shortest Path test - (Dijkstra's algorithm)
+## table A - (Dijkstra's algorithm)
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/Shortest%20Path.png)  
   
-## No. of strongly connected components - (Trajan's algorithm)
+## table B - (Trajan's algorithm)
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/Num%20of%20strongly%20connected%20components.png)  
   
-## Strongly connected component group of input node - (Trajan's algorithm)  
+## table C - (Trajan's algorithm)  
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/Strong%20connectivity%20group%20of%20node.png)  
   
 
