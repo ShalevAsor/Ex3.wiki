@@ -20,7 +20,7 @@ Java graph representation, the new Python graph representation and an existing P
 of [NetworkX](https://networkx.org/).   
   
   
-## Comparison tables  
+### Comparison tables  
 # test  
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/shortest_path.png)
 # test  
