@@ -16,7 +16,8 @@ and translate them into a Python program.
 Initially the Python program represents a directed weighted graph that supports various kind of algorithms.  
 (more info about the kind of algorithms and functions in the ReadMe file)  
 Eventually the main goal of the project was to create a time complexity comparison between our  
-Java graph representation, the new Python graph representation and an existing Python library graph representation of[NetworkX](https://networkx.org/).   
+Java graph representation, the new Python graph representation and an existing Python library graph representation  
+of [NetworkX](https://networkx.org/).   
  
 
 
