@@ -85,7 +85,7 @@ git clone https://github.com/ShalevAsor/Ex2.git
 ```
 
 
-*Note* If you have not yet initialed git you should use this command first :
+*Note* If you have not yet initialized git you should use this command first :
 
 git init
  
