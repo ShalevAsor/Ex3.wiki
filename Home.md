@@ -22,7 +22,8 @@ of [NetworkX](https://networkx.org/).
   
 ## Comparison tables  
 
-![Alt text](https://github.com/ShalevAsor/Ex3/blob/master/data/node's%20strongly%20connected%20component.png "Optional title")
+![HELLOLOLO](https://github.com/ShalevAsor/Ex3/blob/master/data/shortest_path.png "BYEYBTETETE")
+![HELLOLOLO](https://github.com/ShalevAsor/Ex3/blob/master/data/node's%20strongly%20connected%20component.png "Optional title")
 
   
 
