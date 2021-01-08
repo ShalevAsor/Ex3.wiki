@@ -43,7 +43,6 @@ while saving the data to avoid repeating the same position again.
   
   
 ## Plot examples -  
-  
 ### Graph with initialize nodes -
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/A5_plot_example.png)  
   
