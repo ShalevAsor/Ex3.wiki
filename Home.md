@@ -20,7 +20,8 @@ Java graph representation, the new Python graph representation and an existing P
 of [NetworkX](https://networkx.org/).   
   
   
-## Comparison tables
+## Comparison tables  
+![Alt text](/relative/path/to/node's strongly connected component.png?raw=true "Optional Title")
 
 
   
