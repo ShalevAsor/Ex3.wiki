@@ -43,10 +43,10 @@ while saving the data to avoid repeating the same position again.
   
   
 ## Plot examples -  
-### Example graph nodes with initialized position -
+#### Example graph nodes with initialized position -
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/A5_plot_example.png)  
   
-### Example graph nodes with/without initialized position-
+#### Example graph nodes with/without initialized position-
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/random_graph_example.png)
 
   
