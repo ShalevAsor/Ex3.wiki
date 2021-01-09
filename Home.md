@@ -53,6 +53,7 @@ while saving the data to avoid repeating the same position again.
   
 # Comparison tables  
 quick understanding of how the comparison works-  
+by exporting our java test results into a Json file, we could load it into Python and compare between the platforms.  
 the tests shown below are preformed over a total of 5 different graphs, each contains a different amount of vertexes and edges.  
 each table will provide time difference data in seconds comparing a single algorithm between the 3 platforms.
 
