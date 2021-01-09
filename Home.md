@@ -56,6 +56,7 @@ quick understanding of how the comparison works-
 by exporting our java test results into a Json file, we could load it into Python and compare between the platforms.  
 the tests shown below are preformed over a total of 5 different graphs, each contains a different amount of vertexes and edges.  
 each table will provide time difference data in seconds comparing a single algorithm between the 3 platforms.
+the tests had been done on an intel i7gen8, with 8GB ram laptop.
 
 ##### Graph A5 -  48 Vertexes / 166 Edges
 ##### Graph G1k - 1000 Vertexes / 8000 Edges
