@@ -91,7 +91,25 @@ git clone https://github.com/ShalevAsor/Ex2.git
 git init
  
 or you can download the zip file : <br>
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/downzip.png) <br>
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/downzip.png) <be>
+
+## how to install the libraries
+The only library in our project that requires individual installation is mathplotlib <br>
+from the terminal/cmd  : <br>
+```sh
+Install numpy
+``` 
+second step : <br>
+```sh
+Install matplotlib
+``` 
+Note: you should verify that your numpy version is : 1.19.3  
+
+
+
+
+
+
   
 
 
