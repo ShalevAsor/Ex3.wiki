@@ -77,7 +77,7 @@ the tests were done on an intel i7gen8, with 8GB ram laptop.
 ### Connected component(0)  
 ![](https://github.com/ShalevAsor/Ex3/blob/master/data/connected%20component(0).png)    
 ### Connected component(1)  
-https://github.com/ShalevAsor/Ex3/blob/master/data/connected%20componen(1).png
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/connected%20componen(1).png)
   
 ## table C - (Trajan's algorithm)  
 ### Connected components(0)
