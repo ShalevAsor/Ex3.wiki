@@ -61,21 +61,29 @@ the tests were done on an intel i7gen8, with 8GB ram laptop.
 ##### Graph A5 -  48 Vertexes / 166 Edges
 ##### Graph G1k - 1000 Vertexes / 8000 Edges
 ##### Graph G20k - 20,000 Vertexes / 160,000Edges
-##### Graph G30k - 30,000 Vertexes / 240,000 Edges
-
+##### Graph G30k - 30,000 Vertexes / 240,000 Edges  
+  
 - ![#f03c15](https://via.placeholder.com/15/EC953E/000000?text=+) `Python`
 - ![#c5f015](https://via.placeholder.com/15/1AC536/000000?text=+) `Java`
 - ![#1589F0](https://via.placeholder.com/15/5286DC/000000?text=+) `NetworkX`
 
-## table A - (Dijkstra's algorithm)
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/Shortest%20Path.png)  
+## table A - (Dijkstra's algorithm)  
+### Shortest path(0)  
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/shortest_path.png)  
+### Shortest path(1)  
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/shortest%20path(1).png)  
   
-## table B - (Trajan's algorithm)
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/Num%20of%20strongly%20connected%20components.png)  
+## table B - (Trajan's algorithm)  
+### Connected component(0)  
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/connected%20component(0).png)    
+### Connected component(1)  
+https://github.com/ShalevAsor/Ex3/blob/master/data/connected%20componen(1).png
   
 ## table C - (Trajan's algorithm)  
-![](https://github.com/ShalevAsor/Ex3/blob/master/data/Strong%20connectivity%20group%20of%20node.png)  
-
+### Connected components(0)
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/connected%20components(0).png)  
+### Connected components(1)
+![](https://github.com/ShalevAsor/Ex3/blob/master/data/connected%20components%20(1).png)
 
 
   
