@@ -91,7 +91,7 @@ the tests were done on an intel i7gen8, with 8GB ram laptop.
 from  the cmd/terminal use git clone : <br>
 
 ```sh
-git clone https://github.com/ShalevAsor/Ex2.git
+git clone https://github.com/ShalevAsor/Ex3.git
 ```
 
 
